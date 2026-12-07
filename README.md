@@ -1,3 +1,5 @@
 <p align="center">
-<img width="500" alt="imagem_2026-12-07_095521687" src="https://github.com/user-attachments/assets/accb6cc1-eab4-4c74-8639-ac0f3357ab1c" />
+<img width="300" alt="ezgif-3c74d2601967e879" src="https://github.com/user-attachments/assets/698d0cf6-8d8d-4e48-b513-5b7cd2306ee9" align="right" />
+
+<img width="300" alt="ezgif-3ebba3f1351012b2" src="https://github.com/user-attachments/assets/b618a02b-f25d-47a8-b845-6ded749a5537" />
 
