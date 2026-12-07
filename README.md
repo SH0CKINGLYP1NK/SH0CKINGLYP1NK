@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<img width="300" alt="ezgif-3ebba3f1351012b2" src="https://github.com/user-attachments/assets/b618a02b-f25d-47a8-b845-6ded749a5537" />
+<img width="200" alt="ezgif-3ebba3f1351012b2" src="https://github.com/user-attachments/assets/b618a02b-f25d-47a8-b845-6ded749a5537" />
 
 <p align="center">
 <img width="20" alt="8aea874d" src="https://github.com/user-attachments/assets/88fcab89-9887-42dc-b940-55bae257f207" />  ;
