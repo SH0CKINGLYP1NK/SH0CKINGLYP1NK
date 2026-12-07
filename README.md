@@ -10,5 +10,5 @@
 <p align="center">
 <img width="23" height="23" alt="08818d03 (1)" src="https://github.com/user-attachments/assets/4116f81b-70f1-4f63-b1a5-c63eefa7be77" />  ;
   <a href="https://pronouns.cc/@BIGBANGDRIVE">pronouns.cc</a>
-<img width="23" height="23" alt="08818d03 (1)" src="https://github.com/user-attachments/assets/4116f81b-70f1-4f63-b1a5-c63eefa7be77" />  ;
+; <img width="23" height="23" alt="08818d03 (1)" src="https://github.com/user-attachments/assets/4116f81b-70f1-4f63-b1a5-c63eefa7be77" />
 </p>
